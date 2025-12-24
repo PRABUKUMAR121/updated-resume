@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume</title>
+
+<style>
+@page {
+    size: A4;
+    margin: 20mm;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    color: #333;
+}
+
+/* MAIN CONTAINER */
+.resume {
+    max-width: 900px;
+    /*margin: 20px auto;*/
+    background: #fff;
+    padding: 35px;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid #0a66c2;
+    padding-bottom: 22px;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #0a66c2;
+    margin-right: 22px;
+}
+
+h1 {
+    margin: 0;
+    color: #0a66c2;
+    font-size: 28px;
+}
+
+h3 {
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+/* CONTACT */
+.contact {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* SECTIONS */
+.section {
+    margin-top: 30px;
+}
+
+.section h2 {
+    color: #0a66c2;
+    font-size: 18px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+/* TEXT SPACING (GLOBAL) */
+p {
+    font-size: 14.5px;
+    line-height: 1.9;
+    margin: 0 0 16px 0;
+}
+
+/* LIST SPACING (GLOBAL) */
+ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+ul li {
+    font-size: 14.5px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+table th {
+    background: #0a66c2;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    line-height: 1.8;
+}
+
+/* PAGE BREAK */
+/*.page-break {
+    page-break-after: always;
+}*/
+</style>
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="resume">
+
+<div class="header">
+    <img src="profile1.jpeg" class="profile-pic">
+    <div>
+        <h1>PRABUKUMAR S</h1>
+        <h3>PHP / Full Stack Developer</h3>
+        <div class="contact">
+    📞 <a href="tel:+916385802465">+91 63858 02465</a> | 
+    ✉ <a href="mailto:prabukumar529@gmail.com">prabukumar529@gmail.com</a> | 
+    📍 Theni<br>
+    🔗 <a href="https://github.com/PRABUKUMAR121?tab=repositories" target="_blank">GitHub</a> | 
+    <a href="https://www.linkedin.com/in/prabu-kumar-707082193/" target="_blank">LinkedIn</a>
+</div>
+
+    </div>
+</div>
+
+<div class="section">
+<h2>Professional Summary</h2>
+<p>
+PHP / Full Stack Developer with strong experience in building scalable APIs,
+SaaS platforms, CRM systems, and secure authentication using Laravel.
+</p>
+</div>
+
+<div class="section">
+<h2>Technical Skills</h2>
+<table>
+<tr><th>Area</th><th>Skills</th></tr>
+<tr><td>Backend</td><td>PHP, Laravel, REST APIs,Express js,Node js</td></tr>
+<tr><td>Frontend</td><td>HTML, CSS, JavaScript, Ajax, Bootstrap, React Js, Jquery</td></tr>
+<tr><td>Database</td><td>MySQL, MangoDB</td></tr>
+<tr><td>Hosting / Cloud</td><td>CPanel, AWS EC2, Remote Desktop, Virtual Machine</td></tr>
+<tr><td>Tools</td><td>Git, Postman</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>Work Experience</h2>
+<ul>
+<li>
+<b>Full Stack Developer – Milir Groups Of Instution - Coimbatore</b> (Apr 2023–Present)<br>
+- Developed and maintained RESTful APIs for CRM and SaaS platforms.<br>
+- Implemented role-based access control (RBAC) and secured endpoints using Laravel Passport and JWT.<br>
+- Optimized database queries, reducing response time by  using MySQL indexing and query optimization.<br>
+- Collaborated with frontend team to integrate APIs with React.js / Bootstrap interfaces.<br>
+- Conducted code reviews and ensured adherence to coding standards.
+</li>
+
+<li>
+<b>PHP Developer – Freelancer in Fiver</b> (2020–2022)<br>
+- Built backend modules for client web applications and internal admin panels.<br>
+- Integrated third-party APIs (payment gateways, email, SMS) into existing applications.<br>
+- Implemented authentication and authorization for multiple user roles.<br>
+</li>
+</ul>
+</div>
+
+</div>
+
+
+
+<!-- ================= PAGE 2 ================= -->
+<div class="resume">
+
+
+<div class="section">
+    <h2>Projects (Detailed)</h2>
+    <table>
+        <tr>
+            <th>#</th>
+            <th>Project Title</th>
+            <th>Description</th>
+            <th>Tech Stack</th>
+            <th>GitHub Link</th>
+            <th>Published Link</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>CRM & Lead Management System</td>
+            <td>A role-based CRM system to manage the entire lead lifecycle including creating leads, assigning them to team members, updating lead status, and generating performance and analytics reports for efficient decision-making.</td>
+            <td>Laravel, MySQL, Passport</td>
+            <td><a href="https://github.com/PRABUKUMAR121/Laravel-Lead-Management/tree/38b5014960cde189c4249a6ba036ef0393555feb/lead-management" target="_blank">GitHub</a></td>
+            <td><a href="#" target="_blank">Live Demo</a></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Customer Management with Spring Security</td>
+            <td>A secure customer management system that allows creation, updating, and deletion of customers with role-based access control, using JWT authentication for enhanced security of sensitive data.</td>
+            <td>Java, Spring Boot, REST API, MySQL</td>
+            <td><a href="https://github.com/PRABUKUMAR121/spring-security/tree/main/demo/demo" target="_blank">GitHub</a></td>
+            <td><a href="#" target="_blank">Live Demo</a></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Instagram Reels Automatic Posting</td>
+            <td>An automation tool to post videos on Instagram Reels. The script scrapes content from multiple channels and posts selected videos automatically to the user’s account via a browser extension, saving time and effort.</td>
+            <td>Python, PHP, MySQL</td>
+            <td><a href="https://github.com/PRABUKUMAR121/instagram" target="_blank">GitHub</a></td>
+            <td><a href="#" target="_blank">Live Demo</a></td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Whatsapp OTP Reply for Incoming Messages</td>
+            <td>A system that automatically responds to incoming WhatsApp messages with unique OTPs. Supports multiple users and generates reports while tracking message delivery status for better user engagement and security.</td>
+            <td>Whatsapp Web JS, Node.js, Express.js, MySQL</td>
+            <td><a href="https://github.com/PRABUKUMAR121/wa_otp" target="_blank">GitHub</a></td>
+            <td><a href="#" target="_blank">Live Demo</a></td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Zerodha Trading Extension - Auto Buy and Sell</td>
+            <td>A browser extension that automatically executes buy and sell actions on the Zerodha platform when trading buttons appear. This reduces manual intervention and improves trading efficiency for users.</td>
+            <td>HTML, CSS, JavaScript</td>
+            <td><a href="https://github.com/PRABUKUMAR121/fiver_streak" target="_blank">GitHub</a></td>
+            <td><a href="#" target="_blank">Live Demo</a></td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Earning Tracker Extension for Amazon MTurk</td>
+            <td>An extension that tracks multiple MTurk accounts, calculates earnings automatically every 3 days, and provides detailed reports on employee performance, making it easy for companies to monitor productivity and payments.</td>
+            <td>Laravel, MySQL, Bootstrap</td>
+            <td><a href="https://github.com/PRABUKUMAR121/online-learning" target="_blank">GitHub</a></td>
+            <td><a href="https://chromewebstore.google.com/detail/tracker-truk/biocgklgncgfhbnpjjmboakcmadlkgcm" target="_blank">Live Demo</a></td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Custom Proxy Connection Using Browser Extension</td>
+            <td>A browser extension that connects to unique proxies stored in a MySQL database using client-specific credentials. It allows secure and efficient proxy management for multiple clients, enhancing network privacy and reliability.</td>
+            <td>PHP, MySQL, JavaScript</td>
+            <td><a href="https://github.com/PRABUKUMAR121/ecommerce" target="_blank">GitHub</a></td>
+            <td><a href="https://chromewebstore.google.com/detail/vpn-orca/gjgdpgocklpikhbihofimdfdiehioeod" target="_blank">Live Demo</a></td>
+        </tr>
+    </table>
+</div>
+
+
+
+
+
+<div class="section">
+<h2>Education</h2>
+<ul>
+<li>BE ECE - Anna University (<span style="color:#0a66c2; font-weight:bold;">2016–2020</span>) | Percentage: 72%</li>
+<li>Higher Secondary School – Tamilnadu State Board (<span style="color:#0a66c2; font-weight:bold;">2015–2018</span>) | Percentage: 78%</li>
+</ul>
+</div>
+
+
+<div class="section">
+<h2>Additional Information</h2>
+<ul>
+<li>Languages: English, Tamil</li>
+<li>Current CTC: ₹6.6 LPA </li>
+<li>Availability:  45 Days</li>
+</ul>
+</div>
+
+</div>
+
+</body>
+</html>
